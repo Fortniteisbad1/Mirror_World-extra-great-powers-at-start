@@ -10,6 +10,10 @@ literacy = 0.01
 non_state_culture_literacy = 0.01
 civilized = yes
 prestige = 20
+
+#GreaterPowers = prestige
+prestige = 40
+
 # Political reforms
 slavery = no_slavery
 upper_house_composition = state_equal_weight
