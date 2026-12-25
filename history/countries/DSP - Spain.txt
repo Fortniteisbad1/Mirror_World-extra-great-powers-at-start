@@ -14,7 +14,7 @@ civilized = yes
 prestige = 25
 
 #GreaterPowers = prestige
-prestige = 40
+prestige = 35
 
 # Political reforms
 slavery = yes_slavery
